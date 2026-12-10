@@ -1,0 +1,35 @@
+{
+  "account": {
+    "username": "himart.official",
+    "display_name": "롯데하이마트 경주점",
+    "user_fbid": "17841415643848902",
+    "profile_url": "https://www.instagram.com/himart.official/"
+  },
+  "updated_at": "2026-12-10T19:35:40.241+09:00",
+  "source": "instagram-cli posts --account-id 17841415643848902",
+  "note": "Summaries only; captions are not reproduced verbatim. Thumbnail URLs are Instagram CDN links and may expire.",
+  "posts": [
+    {
+      "post_id": "18360716863168061",
+      "date": "2026-12-10 00:24:31",
+      "media_type": "image",
+      "title": "쿠쿠 고메큐브 미니 김치냉장고 51L 한정특가",
+      "summary": "쿠쿠 미식컬렉션 고메큐브 미니 김치냉장고 51L(CKR-CFFL630NW), 너비 37cm 뚜껑식, 노블화이트. 정상가 599,000원, 경주점 행사가 399,000원. 롯데하이마트 경주점, 경주시 원화로 447, 054-771-5444.",
+      "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/948603301_18180898693521462_2403267857963681225_n.png?stp=dst-jpg_e35_tt6&_nc_cat=107&ig_cache_key=NDA0ODkzODE3NTA2MTQ5OTMxNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMiJ9&_nc_ohc=BkZUrelMoMsQ7kNvwGETR7p&_nc_oc=AdoUWVyAyI3tTlWzljx9DFFstUhgFBx7jn3OIPgTKDwumzJsCu6I57j08qlDbzmp3vba8riXiTPQ6uLAVAGaxQgy&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=N06hpOxxb1WlELkh-bUtGQ&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQV7dq99zIaF8v2XZM4tLrXdiaGgn4F6lExQI4D8tkLMvg&oe=6B2033E4",
+      "post_url": "https://www.instagram.com/p/Dgwt9FqDx2z/",
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "comments": 0,
+      "date": "2026-12-09 21:40:54",
+      "likes": 0,
+      "media_type": "image",
+      "post_id": "18095226593247460",
+      "post_url": "https://www.instagram.com/p/DgwbO2YqMY6/",
+      "summary": "김치냉장고, TV, 세탁기·건조기, 겨울 난방가전 비교 안내. 1차 본행사 12/1~12/15, 연말 결산대전 12/16~12/31. 롯데하이마트 경주점, 경주시 원화로 447, 사전상담 054-771-5444.",
+      "thumbnail_url": "https://scontent.cdninstagram.com/v/t51.82787-15/952288741_18180875158521462_5681687312506230648_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ig_cache_key=NDA0ODg1NTgzMjczMDMyMjQ5MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9&_nc_ohc=0gf2OmKnxaUQ7kNvwH-D96S&_nc_oc=Adq96H9MduOzeHGf9kU1aqQDGEtflmPAKyILwVf-7fmq8JYIXkvDFVyNK_SZk03LTefl1KiwEJBX86uuXOUC6W56&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=Xm5r-dd9rene_gILVYgRxw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXs5zGoTxXDI4dqCTPNFDjRaCwXmeGc-JFNfPxJP-twRg&oe=6B203581",
+      "title": "12월 김장 가전 특가 · 연말총결산 안내"
+    }
+  ]
+}

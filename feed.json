@@ -5,10 +5,21 @@
     "user_fbid": "17841415643848902",
     "profile_url": "https://www.instagram.com/himart.official/"
   },
-  "updated_at": "2026-12-11T15:15:03.621+09:00",
+  "updated_at": "2026-12-11T15:59:22.387+09:00",
   "source": "GitHub Actions: Instagram Graph API",
   "note": "Summaries only; captions are not reproduced verbatim. Thumbnail URLs are Instagram CDN links and may expire.",
   "posts": [
+    {
+      "post_id": "18132434732479146",
+      "date": "2026-12-11 06:21:41",
+      "media_type": "image",
+      "title": "롯데하이마트 경주점 인스타그램 게시물",
+      "summary": "새 게시물 — 자세한 내용은 원본 인스타그램 게시물에서 확인하세요.",
+      "thumbnail_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/952287867_18181108309521462_5653156521634370723_n.png?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uld4hDMeUpwQ7kNvwFEA7AY&_nc_oc=AdpOGx3n3IbDvpIEgUEp1MODH40vOmnbCZhXRabp53KRuBZaxcq5GZbOD8X8-dJ6g5M&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=i14fQHWG-hgvY4JDQQ1gDA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUBOKntgTZrBw42xBjTrI9WrpyE7pqrMXuwvyShSWyiGA&oe=6B2184B8",
+      "post_url": "https://www.instagram.com/p/DgzEsYxjzpd/",
+      "likes": 0,
+      "comments": 0
+    },
     {
       "post_id": "18360716863168061",
       "date": "2026-12-10 00:24:31",

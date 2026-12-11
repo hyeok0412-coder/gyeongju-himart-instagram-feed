@@ -2,8 +2,7 @@
 """Fetch @himart.official media via the Instagram Graph API and merge into feed.json.
 
 Runs in GitHub Actions. The access token comes from the IG_ACCESS_TOKEN
-repository secret. Preserves existing curated entries; new posts get a
-generic title/summary. Exits non-zero on API failure so the run is visible.
+repository secret. Preserves curated titles and updates generated titles from Instagram captions. Exits non-zero on API failure so the run is visible.
 """
 import json
 import os
@@ -21,6 +20,62 @@ ACCOUNT = {
 }
 FEED = "feed.json"
 KST = timezone(timedelta(hours=9))
+DEFAULT_TITLE = "롯데하이마트 경주점 인스타그램 게시물"
+DEFAULT_SUMMARY = "새 게시물 — 자세한 내용은 원본 인스타그램 게시물에서 확인하세요."
+
+
+def caption_title(caption):
+    if not isinstance(caption, str):
+        return DEFAULT_TITLE
+    for raw_line in caption.splitlines():
+        line = " ".join(raw_line.split())
+        meaningful = any(
+            ch.isalnum()
+            for word in line.split()
+            if not word.startswith(("#", "@", "http://", "https://"))
+            for ch in word
+        )
+        if meaningful:
+            return line if len(line) <= 100 else line[:99].rstrip() + "…"
+    return DEFAULT_TITLE
+
+
+def publication_date(timestamp):
+    try:
+        parsed = datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            return ""
+        return parsed.astimezone(KST).strftime("%Y-%m-%d %H:%M:%S")
+    except (AttributeError, TypeError, ValueError):
+        return ""
+
+
+def merge_posts(items, existing):
+    merged = {}
+    for it in items:
+        pid = str(it.get("id") or "")
+        if not pid or pid in merged:
+            continue
+        saved = existing.get(pid)
+        if saved and saved.get("title_source") != "caption" and saved.get("title") not in (None, "", DEFAULT_TITLE):
+            merged[pid] = saved
+            continue
+        title = caption_title(it.get("caption"))
+        media_type = (it.get("media_type") or "").lower()
+        merged[pid] = {
+            **(saved or {}),
+            "post_id": pid,
+            "date": publication_date(it.get("timestamp")) or (saved or {}).get("date", ""),
+            "media_type": "video" if media_type == "video" else "image",
+            "title": title,
+            "title_source": "caption",
+            "summary": DEFAULT_SUMMARY if title == DEFAULT_TITLE else "",
+            "thumbnail_url": it.get("thumbnail_url") or it.get("media_url") or (saved or {}).get("thumbnail_url", ""),
+            "post_url": it.get("permalink") or (saved or {}).get("post_url", ""),
+            "likes": (saved or {}).get("likes", 0),
+            "comments": (saved or {}).get("comments", 0),
+        }
+    return sorted(merged.values(), key=lambda x: x.get("date", ""), reverse=True)
 
 
 def main():
@@ -48,34 +103,12 @@ def main():
             }
         except Exception:
             existing = {}
-    merged = []
-    for it in items:
-        pid = str(it.get("id"))
-        if pid in existing:
-            merged.append(existing[pid])
-            continue
-        ts = (it.get("timestamp") or "").replace("T", " ").split("+")[0]
-        media_type = (it.get("media_type") or "").lower()
-        thumb = it.get("thumbnail_url") or it.get("media_url") or ""
-        merged.append(
-            {
-                "post_id": pid,
-                "date": ts,
-                "media_type": "video" if media_type == "video" else "image",
-                "title": "롯데하이마트 경주점 인스타그램 게시물",
-                "summary": "새 게시물 — 자세한 내용은 원본 인스타그램 게시물에서 확인하세요.",
-                "thumbnail_url": thumb,
-                "post_url": it.get("permalink", ""),
-                "likes": 0,
-                "comments": 0,
-            }
-        )
-    merged.sort(key=lambda x: x.get("date", ""), reverse=True)
+    merged = merge_posts(items, existing)
     feed = {
         "account": ACCOUNT,
         "updated_at": datetime.now(KST).isoformat(timespec="milliseconds"),
         "source": "GitHub Actions: Instagram Graph API",
-        "note": "Summaries only; captions are not reproduced verbatim. Thumbnail URLs are Instagram CDN links and may expire.",
+        "note": "Generated titles use the first meaningful caption line. Thumbnail URLs may expire.",
         "posts": merged,
     }
     with open(FEED, "w", encoding="utf-8") as f:

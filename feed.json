@@ -5,10 +5,22 @@
     "user_fbid": "17841415643848902",
     "profile_url": "https://www.instagram.com/himart.official/"
   },
-  "updated_at": "2026-12-21T10:20:05.341+09:00",
+  "updated_at": "2026-12-21T16:25:56.138+09:00",
   "source": "GitHub Actions: Instagram Graph API",
   "note": "Generated titles use the first meaningful caption line. Thumbnail URLs may expire.",
   "posts": [
+    {
+      "post_id": "17917283460669055",
+      "date": "2026-12-21 13:30:34",
+      "media_type": "video",
+      "title": "경주 가전, 2027 오픈세일 사전예약 하셨나요? 삼세페·엘라쇼에 하이마트 오픈런 혜택까지 겹쳐서 받을 수 있어요. 오픈런 사전예약 12.12~1.7, 롯데하이마트 경주점 경상북…",
+      "title_source": "caption",
+      "summary": "",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/957901508_18183157900521462_1493145021120198021_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gnkT1eKciZ0Q7kNvwGMXWsa&_nc_oc=Ado8FIPzQNF_BgKwsWmYg16FJ6xnm3-DCuF9GDGYTJc3ZZFp4UYVhuNzuESYh5xkuWA&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uqDvdN1b178pwIA5VNC5uQ&_nc_tpa=Q5bMBQK5Yd4byOJysJkMI9RltGAG-LUecehWXBpa7k8tW0CY61m5VniGXSmdQBxoPtXXgCoJvOPr9EcSHQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXtVUA5pJIYWMzjbs_qp73FUm34fHa90BN15R3vYL6FMA&oe=6B2EAD5D",
+      "post_url": "https://www.instagram.com/reel/DhMn6kAO1NT/",
+      "likes": 0,
+      "comments": 0
+    },
     {
       "post_id": "18123458002999901",
       "date": "2026-12-18 12:58:14",
@@ -16,7 +28,7 @@
       "title": "경주 가전수리 올케어, 가입비 5만원에 2년 보장돼요.",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/961514082_18182537596521462_3593755092457888670_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=j1RbnPnZGiEQ7kNvwFRB1z3&_nc_oc=AdoRNlO5Mygo2fXx7Hf8ySsNrdEaLTWqBgNJIeRSaKJJ6U5mncj2T_tyK8oGAIbYFZk&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=_1qc9t8KA7w2wh8WLZiryQ&_nc_tpa=Q5bMBQIPUO70IQvON1g4Eb7iH_EsLsLe-Wt07MGrLhvLJTVD_15d1yrQfvX2PGMX5dCDcdLeTwJaun8DIg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQX5i5kh0WlJKZQHCByhVPGzvP8ibPvmhWKLB6EDLXe3DA&oe=6B2E6B23",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/961514082_18182537596521462_3593755092457888670_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=j1RbnPnZGiEQ7kNvwHOh6s3&_nc_oc=AdpoGPvQadOlfxz1X6qD99BUbsnWwPwb0-CpyIsZzERW3BuxLuxKwu-YCdA_GH4gbbs&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uqDvdN1b178pwIA5VNC5uQ&_nc_tpa=Q5bMBQJabz5fWUYxhx-edc9jSmM7xYHzyIiXPdDRZzR_iDNw3k9L4zkKWpO4f-isKU4gNAzbpZ6nt6VLxg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXhG08VGl6VpDWinRwKirp6-Ci42zfPX8b4qE21zwD35g&oe=6B2EA363",
       "post_url": "https://www.instagram.com/reel/DhE10U1ugDn/",
       "likes": 0,
       "comments": 0
@@ -28,7 +40,7 @@
       "title": "경주 보일러 배관 청소, 방마다 온도 차이 크다면 점검 신호예요.",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/960729535_18182422327521462_2179209267372402595_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IAjJdNRDVRYQ7kNvwFWbGpv&_nc_oc=AdojKywiRL5CXCOrt4boNLbBf8gSiZkE1FerA4sawT2vao6mY9l9w2noQ79LbGURmBc&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=_1qc9t8KA7w2wh8WLZiryQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVeaq4Tb1b00BKjbXDYfzF1XbpVExvhm4g6IvKfIg4Lrw&oe=6B2E66F0",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/960729535_18182422327521462_2179209267372402595_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IAjJdNRDVRYQ7kNvwHKA-K-&_nc_oc=Adp5OcghDLcx9Hu_MwDsIDG8mK7tFW8ynkAfPoC9oxVvwVrqaFWdqTXzT-PazKQqRJA&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uqDvdN1b178pwIA5VNC5uQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQX24DVrcyTLDcl_TAsQEQuqIziZkJLgPiAsLbnsxkX-mA&oe=6B2E9F30",
       "post_url": "https://www.instagram.com/p/DhDS8-eDv4-/",
       "likes": 0,
       "comments": 0
@@ -40,7 +52,7 @@
       "title": "경주 보일러 배관 청소, 방은 차갑고 난방비만 오른다면? 🔥",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958174257_18182157802521462_1272133047401857559_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YGtY_PAsNT4Q7kNvwGi8xVY&_nc_oc=Adqi9wwyaQaNhgai_C_THp8vlacpLz8GBUnPu95Vs_PMVYOkovtOJMiXXZyAi38gHEw&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=_1qc9t8KA7w2wh8WLZiryQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWO6a10vZElO6N4tbGCdI9agN9tMYZV-3Bckud2F7oE8Q&oe=6B2E5AAA",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958174257_18182157802521462_1272133047401857559_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YGtY_PAsNT4Q7kNvwHauFP0&_nc_oc=AdrY9_KQcTcndQAkffuF3EEkJ_QSGA2roLxJ3mAdCLRiFT3beUU-btTdyjTaOTLQbqk&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uqDvdN1b178pwIA5VNC5uQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWQ6pNWr4Qn0lbnR2iaXWjjFRyY1IbKu85C6KGF2H0Jbg&oe=6B2E92EA",
       "post_url": "https://www.instagram.com/p/Dg_tJr8jtuR/",
       "likes": 0,
       "comments": 0
@@ -51,7 +63,7 @@
       "media_type": "image",
       "title": "🎄 경주하이마트 진열 특가 🎄",
       "summary": "",
-      "thumbnail_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/952287867_18181108309521462_5653156521634370723_n.png?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=J4yipk2v-7cQ7kNvwGY1qJQ&_nc_oc=AdrQCYAR0KL16rZ3a7cuSypRdIy250AFd6ZAFDewuFz5IMVqSQxLZXNZTjsN52jsfL0&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=_1qc9t8KA7w2wh8WLZiryQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWlmrDXXc_2nMb4S-GoSw4FWX_rxo6p1t4-sk-oILiraQ&oe=6B2E4338",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/952287867_18181108309521462_5653156521634370723_n.png?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=J4yipk2v-7cQ7kNvwGFLI-k&_nc_oc=AdrRz8ulRYCs-04WWOteYV1DxpAcUCXTkG6F9qPWQk6PwePaAFpLY29m1ViM1-XaXDQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=uqDvdN1b178pwIA5VNC5uQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVyFvdE9VJp1K3QTOaDcRP7V03Q7rJRjQMjuFsCLatZ2Q&oe=6B2EB3B8",
       "post_url": "https://www.instagram.com/p/DgzEsYxjzpd/",
       "likes": 0,
       "comments": 0,

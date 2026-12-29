@@ -5,10 +5,22 @@
     "user_fbid": "17841415643848902",
     "profile_url": "https://www.instagram.com/himart.official/"
   },
-  "updated_at": "2026-12-29T12:57:06.571+09:00",
+  "updated_at": "2026-12-29T21:09:29.548+09:00",
   "source": "GitHub Actions: Instagram Graph API",
   "note": "Generated titles use the first meaningful caption line. Thumbnail URLs may expire.",
   "posts": [
+    {
+      "post_id": "18108708827384831",
+      "date": "2026-12-29 20:30:14",
+      "media_type": "video",
+      "title": "📍 경주 가전 1월 행사",
+      "title_source": "caption",
+      "summary": "",
+      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958125840_18184817728521462_7508117709153709226_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=foM-F3YBl7QQ7kNvwEjHKk-&_nc_oc=Ado6jpKE86R1LUPif6PhV_L_LjWBOfwQa0rVQRLBZRACHRMRIsT2Nqnc76NtFWoyQSA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_tpa=Q5bMBQJXoKAoL2PasN26302r7z4UVnPc6zeirZ4caZVaS7GBdMC4XfKEybW4kfyT9eQ9wvAYY5UnWL_9nQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQauRJ9OiTsX-jToMujHxDy3HWzFPTG_vBJpEafGS4HKUg&oe=6B395F69",
+      "post_url": "https://www.instagram.com/reel/Dhh-ReQzwd_/",
+      "likes": 0,
+      "comments": 0
+    },
     {
       "post_id": "18107809697658027",
       "date": "2026-12-28 12:00:25",
@@ -16,7 +28,7 @@
       "title": "경주 혼수 가전, 모델부터 고르면 막히는 거 아세요?",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958340414_18184571638521462_2409743537002057637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a43QKV0RwNIQ7kNvwG9DhEY&_nc_oc=AdqS6Ol22d7dw0Z6h6vp8fAUisEvCyFhE8c89M-cJ2QvWLMpPmP2LuCrWsW3f5nDeKQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_tpa=Q5bMBQIt0Uz84L6FWwBF_iZ__H5_7fnTlh-qROP8uXuP2lRdXtVHQNhqt3zbxhJ0oolQjeqAng5yITTffQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYFVaanzQ6Q7opQqSOC9rqDzhov2K9XSj6lEgLFZWrhVA&oe=6B38F8BE",
+      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958340414_18184571638521462_2409743537002057637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a43QKV0RwNIQ7kNvwE9E6OR&_nc_oc=Ado-Z6CMETLR2DK0ZIc8b4sXXGzli_zswHLREBJ-2QG0V7_PA-xHf3JEq-ypUMygNBc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_tpa=Q5bMBQJPX560WHFIoG9H_E57M2MDCB7vKDW1pnq7XGX3a4BO-XNRrxA5XfWhCp-VrGm145qouZa9ZwfNZA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbr6tGD3fpKmims7L65DG3lkDmIJzqL-lgp_UXsyYA9aw&oe=6B39693E",
       "post_url": "https://www.instagram.com/reel/DhefKYPpIuW/",
       "likes": 0,
       "comments": 0
@@ -28,7 +40,7 @@
       "title": "경주 혼수 냉장고, 몇 리터가 맞을까요?",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/966511920_18183835087521462_8753926367412159719_n.png?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=k-PFBCMs-gkQ7kNvwGpDtlX&_nc_oc=AdoNK_ARV1jcsc_TBKuuTbj2gLO3JjnURi7J7_gqGPTotjW1KFrVQy5Lf2zwtYElFiA&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZk9TR_OuBPU1SnkZzijlfChUB-VrfsK6Kgsy_h4KhHUQ&oe=6B390D78",
+      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/966511920_18183835087521462_8753926367412159719_n.png?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=k-PFBCMs-gkQ7kNvwG6_f23&_nc_oc=AdpqE2UcKUXm2TpuUuxkYqqsXZwE9QSTzkC87LCbEp9oXCygfuAQvhLgVP64mP58QxQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYCqw7mIU5m8LH-lnmjch0wXdmve0SW-4f4SQy6r5NJxw&oe=6B397DF8",
       "post_url": "https://www.instagram.com/p/DhVNuWOjDHx/",
       "likes": 0,
       "comments": 0
@@ -40,7 +52,7 @@
       "title": "경주 가전 그랜드 오픈 🎉 롯데하이마트 경주점, 1월 1일(금)",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/982383883_18183847576521462_7399668140566972397_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOpk4C07b-4Q7kNvwH55-Vg&_nc_oc=AdoIvHlmf4rCBsDCX4dSCNZRT6j6YoU0PnTCtF5HsHjtvIoVPajVUZKfIi9Vv7iMna4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_tpa=Q5bMBQJK4RraAL8CH0-c1KMRypJYFzLvtWMFqA2C2h29qnzZz2kJcsSCLzB_dAapmp_L6rDhGIjBsZR3FQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQaVwJPIrpGvf_GZqLhOnh41LHXkuxQSxE9n_n8jYGYjWQ&oe=6B390A72",
+      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/982383883_18183847576521462_7399668140566972397_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOpk4C07b-4Q7kNvwH_jr_H&_nc_oc=Ado14SWTulLjzC4ZIaYfO8I6GD9CO64JdcE4WCYlOUwhkRO9Y39ZIM3FYB5mfCdkuPs&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_tpa=Q5bMBQJUvn3BE4Ra8M_6m_yCaeXQl9Ji30-ZB51orSu_VpbeJc8QpgngrxoSecogbHX5Mt3TiJ_p-2gtQQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZd8Ry15voifrr-3oq_hCfSHQR_ne5PveUghS4aTj9Jlg&oe=6B397AF2",
       "post_url": "https://www.instagram.com/reel/DhVWasEsjbx/",
       "likes": 0,
       "comments": 0
@@ -52,7 +64,7 @@
       "title": "경주 세탁기·건조기, 사기 전에 설치 자리부터 재보셨나요? 가로 치수만 보고 고르면 깊이가 안 맞거나 문이 제대로 안 열릴 수 있어요.",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958389355_1163847283197765_3367111888662722358_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=q_ZXmuiPYUcQ7kNvwG8OvUU&_nc_oc=AdqBm0mjxLSdjNX6pO_RHwp3FCCtwh86GCPVmI1hNR-8p7t8VuKVzTkcph4n0xf1fcA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_tpa=Q5bMBQI8D_WBiA1iddk8YwOZpqJUAULKMiB4fVYER99qN8xUje3DJCzxB5b9ufxM05ScjkN2l2GUMYs0Vg&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYcrqEks5V0x-889aMSJ87vPOJTxVKBfPSW775Dbilsuw&oe=6B391D7A",
+      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958389355_1163847283197765_3367111888662722358_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=q_ZXmuiPYUcQ7kNvwGvnvVb&_nc_oc=AdrLH6GoGTPpHIFNN_iY7S1T2YRET8gs4WQ74-4Rvng_oAmu_eKqpMUhIjblxkRgcZM&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_tpa=Q5bMBQI7OVMmBcO6tZi_3UqzIlyluNqk6kiLWqb4XwJ_Gof8jj3CbEroNHeX9SBWCESudr4-W2rg8ZIYjw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQby3h2HDzC19kZudn-8mLfswP0FfrOHfy3iJcnA8XYyRQ&oe=6B398DFA",
       "post_url": "https://www.instagram.com/reel/DhSnCZPOsFC/",
       "likes": 0,
       "comments": 0
@@ -64,7 +76,7 @@
       "title": "경주 혼수 가전 견적, 같은 품목인데 왜 금액이 달라질까요?",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901492_18183425713521462_8045177446327141284_n.png?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Qeh6HOxM6RMQ7kNvwHK2maH&_nc_oc=AdpHBmA6rUQwrDIrKQclh2UfjVjAOY3D6m8_lDkgMfEIOiIkS5exQs_E_FKAzL0f4w0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQY1d_KX7bo8siORR5Q-Xb_3HTwKh7Ss9wPV_7yccGtyzg&oe=6B3903F3",
+      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901492_18183425713521462_8045177446327141284_n.png?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Qeh6HOxM6RMQ7kNvwHiNWZ_&_nc_oc=Adrf0_mU8YTQg1iO8XmulqwLRTwH3YLBp4Ot_tjr-Ru-Myh4WNdSfXTMjBQ_s3uToDE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbL89IvQszUvflUc2l-sZ_4BTs9Xeppn294tcyIj4yqkA&oe=6B397473",
       "post_url": "https://www.instagram.com/p/DhQLFVgk549/",
       "likes": 0,
       "comments": 0
@@ -76,7 +88,7 @@
       "title": "2027년 첫 가전 준비,",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/964402590_18183392668521462_1078372373473296475_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0XZ49rGZu5kQ7kNvwFRF-jJ&_nc_oc=Adq9EHj6KwpxIzOmnqc59us-B5rMZkNGMYH_q3-H9ydFnTuWAogxIQY7WGfhnM--zZY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_tpa=Q5bMBQKuthqrWBX_yMhOdmk_y-hUtiv4U77fHi5ceNlGG3uMS1dPJh8VfD6c_5hFMXk3zqgzaEENWK74gg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYQdvzr32bdA6qR4_tVuwTsY2nPtdqy0fXtDin74UDh0w&oe=6B39093B",
+      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/964402590_18183392668521462_1078372373473296475_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0XZ49rGZu5kQ7kNvwF2p7oh&_nc_oc=AdpHvaok19xfY2rWhH3icbjC_6AXmy4txh6iKlaIlM-QIlM3Pij4iYG8dwfnsH_yPMM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_tpa=Q5bMBQKvizESgpuQJrovZetJlWUg5l8aqBAmV6uNmF9hSpKA_IOTHeiynUhvuZ-nOafymEOIJxIlQjKdIA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYRBdAIwjiKvfFac6efoQ7MnyzlFbSe3u6Xm6BNR-LcCQ&oe=6B3979BB",
       "post_url": "https://www.instagram.com/reel/DhPxPkmOIBQ/",
       "likes": 0,
       "comments": 0
@@ -88,7 +100,7 @@
       "title": "경주 가전 상담, 롯데하이마트 경주점에서 어떻게 받나요?",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/960724811_18183335116521462_8852897190588835687_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OyO8gok6ijgQ7kNvwFIzb-d&_nc_oc=AdqzSN9rgIAITyheB6xyKD1vxfWzDlGTGyOhf11v7OZIEWVYSIaxFVkMDGwBnrMOmHY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZpXsi3RMxH7b88kPtjMpfuv3tuwwC2whQi9Mg0hW-KGg&oe=6B391ABF",
+      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/960724811_18183335116521462_8852897190588835687_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OyO8gok6ijgQ7kNvwGYR-op&_nc_oc=Adp5nK_R6EM7Uq4GNlhjDcXcxEuUD2UnrEHj_UW3nKuTxqyTfL4PqEHhOhZLzory5Do&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQauMvn7VnpVt9VyWeF4_vU_FLdPYF-gUg_33iR9CMC8bw&oe=6B398B3F",
       "post_url": "https://www.instagram.com/p/DhPD53-jHr_/",
       "likes": 0,
       "comments": 0
@@ -100,7 +112,7 @@
       "title": "경주 혼수 가전 견적, 무엇부터 준비하면 좋을까요?",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958424103_18183334867521462_1256621619012181884_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Aoga0vb7gSYQ7kNvwFPLk_T&_nc_oc=Ado2RX39Mj9m40IjUoWlrB2TwKec0ais3qAnMdAsZf9JSAuzX35EFRKMoLnQnryhfVk&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbombLt-ShgRIfDLtZUO9ATzn_3xId2SUOfhnUmViHRoA&oe=6B390531",
+      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958424103_18183334867521462_1256621619012181884_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Aoga0vb7gSYQ7kNvwEKRIYk&_nc_oc=Adoqs__mfZi8JQHnMbC3HCv-DJe2A_4fPjlFoEo86jJ7o-Tk8FkGpKVN3JEE5iC9aSc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQasBgS9xaprmpMSOg2ps6thLA5fw1LbJOsvXK36Ggr7-g&oe=6B3975B1",
       "post_url": "https://www.instagram.com/p/DhPD17bjEMi/",
       "likes": 0,
       "comments": 0
@@ -112,20 +124,8 @@
       "title": "롯데하이마트 경주점 2027 오픈세일 사전예약, 언제까지인가요?",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958216750_18183334699521462_4187734870321483106_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VDGLMFZEaUoQ7kNvwEJ7hHY&_nc_oc=AdqDDi0fz41LGsVZBozzjF1YHF3Ugd9miWQv25Fhl9spaZTXE_YSKZoqGUXZndJ76u4&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQb-STt1icLDy8ezonPHQ32V7eYbpqbEhfQ8xAd-IsxgLg&oe=6B390CFE",
+      "thumbnail_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958216750_18183334699521462_4187734870321483106_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VDGLMFZEaUoQ7kNvwFHIboa&_nc_oc=AdoQr9tEP37fhTjrKB3b82M03Ha5OAz9markR602v3yyk7An0E15WOY5fW8NExEhO1E&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Saodns0lAyy3Tq7w2iK85g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYdBsYFv8MHYCc-bIo9mOg7X7pIrWbuZ-jOhqToH5eMug&oe=6B397D7E",
       "post_url": "https://www.instagram.com/p/DhPDx3mDPo7/",
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "post_id": "17917283460669055",
-      "date": "2026-12-21 13:30:34",
-      "media_type": "video",
-      "title": "경주 가전, 2027 오픈세일 사전예약 하셨나요? 삼세페·엘라쇼에 하이마트 오픈런 혜택까지 겹쳐서 받을 수 있어요. 오픈런 사전예약 12.12~1.7, 롯데하이마트 경주점 경상북…",
-      "title_source": "caption",
-      "summary": "",
-      "thumbnail_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/957901508_18183157900521462_1493145021120198021_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=t90frgGr2xIQ7kNvwFFX1Gj&_nc_oc=AdoOKDxttLzGTA6Wz6PGtOj_SH2xMEWIwdtls5-9JdozJhwTrbSjOco780NxtNcoe5k&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=l21lFQ9mmAIsO7aSNQ1tHg&_nc_tpa=Q5bMBQKWQu48e2lfArQd6tFw1iwepC1D4L0SzcZJzT_Lejt1s3EbQ_01bd_A7RZsn60vS5PKj47_rQvuEw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbPNcHp9R20pRns30mxSh_WEYluvS0lE_fzAA0QB3Unkw&oe=6B39011D",
-      "post_url": "https://www.instagram.com/reel/DhMn6kAO1NT/",
       "likes": 0,
       "comments": 0
     }

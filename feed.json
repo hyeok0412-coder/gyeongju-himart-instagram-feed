@@ -5,10 +5,22 @@
     "user_fbid": "17841415643848902",
     "profile_url": "https://www.instagram.com/himart.official/"
   },
-  "updated_at": "2027-01-01T12:20:40.707+09:00",
+  "updated_at": "2027-01-01T20:31:36.193+09:00",
   "source": "GitHub Actions: Instagram Graph API",
   "note": "Generated titles use the first meaningful caption line. Thumbnail URLs may expire.",
   "posts": [
+    {
+      "post_id": "18115468813919635",
+      "date": "2027-01-01 14:04:15",
+      "media_type": "video",
+      "title": "고양이가 말했다. 내 참치 왜 먹었어 🐱",
+      "title_source": "caption",
+      "summary": "",
+      "thumbnail_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/982689879_2674636149627272_4796702531458272820_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HllGs5-YPEsQ7kNvwFZSkgz&_nc_oc=Adqw7YlN1y-tZWiWZOTJln2MBPCq-6LlTzEQ0wg3UeytaRtOg2ypnZINzlFE1RqHijM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQLk-1lL1R8Clu7nidljSif0-7alW0o54cUTQmSbxLJJbd_YRic0eH68KGVIH4qMB4Ku_qDz2K7uKQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQa3M0oK4ttMlUPSXFDv8YrhYrPjks7fHVgPrtF54pRzBg&oe=6B3D62E6",
+      "post_url": "https://www.instagram.com/reel/DhpAeIIKvIy/",
+      "likes": 0,
+      "comments": 0
+    },
     {
       "post_id": "18138091990957328",
       "date": "2027-01-01 09:03:16",
@@ -16,7 +28,7 @@
       "title": "사과 안 했더니 집이 부서졌어요 📺",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/968996437_1809725060126106_6737221095947988246_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=XlEc5T16m5kQ7kNvwG2oa_z&_nc_oc=Adpvbku9MDqAm8zezZ06ZyGzmNjQv1FyPh439wQ00elYWge8aVaKVeLAjQ-ORI3cRaM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_tpa=Q5bMBQL9r4fJ4mKI7XC-M1g1apiPczLMLH-P1jWNISZDfhMXsQ8mjN19vtMmvjMmlrrnRE3XKs_ihpvImw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQbK6i-BahwsxKWggKabOZ-IfgnC6uRATFD8Uh-gKTDirA&oe=6B3CF6EB",
+      "thumbnail_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/968996437_1809725060126106_6737221095947988246_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=XlEc5T16m5kQ7kNvwGqe2ie&_nc_oc=AdqrQaV7gtbUxOSGazYKcMI8z7Y13Vc1J9Ptsa-u5f-V4dgVH0C-Q9muRlq2VOPKfJs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQJ7rmJEld4NRZ3ECjMflNNrVQ0PbunWlNYRMZ432ir2dUyjH3r0gzGdXQI7C1IrjZZ-yFHh3jH74A&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQbakjWi4sZmqC4YRUl4I-hokOH1aKp-aB6dVCzlkRz4gg&oe=6B3D676B",
       "post_url": "https://www.instagram.com/reel/Dhod-9TKJxB/",
       "likes": 0,
       "comments": 0
@@ -28,7 +40,7 @@
       "title": "복을 냉장고에 넣었더니 터졌어요 🧧",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/991214866_2041407040577982_5259305013375031940_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=usLOoT48Q5EQ7kNvwHr9hxg&_nc_oc=AdpM1ChIBKhq56sEUovYVZXd_CLC6iSD1pYWtMF4YXVvGizAkFLUCyilIkxslYHX9rU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_tpa=Q5bMBQI2LPhJtTHmKWC8W3f5nvDKWUYq-UIaXNl03ZTF63j2_kmU69smUD4KMirxUXlWv3ARnYNItiIlfg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQaLmVqAZbFfe6iG010RE6nqYzGp-tg-4GYcIIWm4YYGYA&oe=6B3CFD51",
+      "thumbnail_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/991214866_2041407040577982_5259305013375031940_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=usLOoT48Q5EQ7kNvwEYO9iT&_nc_oc=AdpOKOQWC6qPRJ2v82NF4qMPRIAZkB4tatoVb7uw2mNzAvGA32Dp-YkYXf0p1SKGPy8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQLraZZz_hmSWvCqJAbrgB5G7ner276gs_MdrYcLnB77Jk7lxbJQ1p90Fer_PUs4HfoXqYV5GH-4Zg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQYo1IeSYbtuAM9-aqkrHNyHkKFCj4YFgSqUOYghn45feg&oe=6B3D6DD1",
       "post_url": "https://www.instagram.com/reel/Dhm9DsjKDdw/",
       "likes": 0,
       "comments": 0
@@ -40,7 +52,7 @@
       "title": "고양이가 출근했더니 판매왕이 됐어요.",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/983041404_1880928413098446_5907487085723990768_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mHKFIEp0dqQQ7kNvwFCyMeE&_nc_oc=AdowDJW_WC-CwpqGLG6xdziAkl_S3Upn0vQn0x0h9-W-etN1c4AYFgWF7BRx3SY_xuQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_tpa=Q5bMBQIoHS-6j0tcXmxP14bo3Ehb32OpqCWEZV06uDNSK7rxOpU0D5KXKIpVGkQSdsrWe9aPsB4gW4ZFgw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQZetKoNJrvzXUbq3QJ_brVJ444Y8RMT4jWkzde9_nNL8A&oe=6B3CE651",
+      "thumbnail_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/983041404_1880928413098446_5907487085723990768_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mHKFIEp0dqQQ7kNvwFaIttS&_nc_oc=Adp99-odyQnweWYhlz2OQV9la0kX2hT1t3u-fFBcpqSR-yLbgaiWbjkNlIgQtEIyw5E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQLqSYCoiupgbBzIzeaus3a-VNL2nteBIWeCi_LErSF8CZ-zeZ3rIEsc6jHiPYdI4Zc7TH59crd5nQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQbl1s1RYoPVhbSdYV59B9BgzfaIbR1b7tW3j2dhqhiYGg&oe=6B3D56D1",
       "post_url": "https://www.instagram.com/reel/Dhmz8RiKg2j/",
       "likes": 0,
       "comments": 0
@@ -52,7 +64,7 @@
       "title": "경주 이 마을에서는 버튼을 누르면 10초 전으로 돌아가요.",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/963203760_2414189716004384_487559580883077017_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=CSSCbccW1-kQ7kNvwGZDFlV&_nc_oc=AdpI5kRBlWeYTE-8vyn6swXJotZ3ouFoB7iy3aZxgFYZUnr85EsMlokBtCIwIFOW_tE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_tpa=Q5bMBQLRLCL7L6pRavVwaQfyFhjGT9G0SSGeQxm8l5v_Rfxr-Qhy2s2RSiCoxtbFNMQHr5XQPL-Sxa-K4Q&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQZ2AOoFNK8PTeMe2DxkWc0EaRL9jrYk2OLH4S2fOJLZlw&oe=6B3CED00",
+      "thumbnail_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/963203760_2414189716004384_487559580883077017_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=CSSCbccW1-kQ7kNvwGt4w55&_nc_oc=Adotgn7Jkm4lui8d4hKTqZZwJikvgv0fXpPyOtSVTYb8oMbdUnQIizT_t60q546cGv4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQK4MHSltLOR7gFiuZI9P1CFYpTUtsrdxB6gIU3r12kNXErL500-P_qNpcJ6vLLQZEpAK0vLnGlvpQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQZUBTfPYO15aOa536H5h-sDvCzZV2vr5o4awUrGgIv0HQ&oe=6B3D5D80",
       "post_url": "https://www.instagram.com/reel/DhmE0V9s_ET/",
       "likes": 0,
       "comments": 0
@@ -64,7 +76,7 @@
       "title": "경주 이 마을에서는 거짓말을 하면 넘어져요",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/968996001_18184979356521462_4809062693662468910_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=obMlwJwk8rMQ7kNvwEU0vO3&_nc_oc=AdqJ3qkKn7Kf2aGNwApAxCz46vo12M7U1XpIgjs__5LeWeZElUPXCkXpvWKpibRiyIs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_tpa=Q5bMBQIs2UrHnEIewIeVoWGcome6tYgAgAvBEYZgYiHbZZ1jnFcDxIN9acx9PQJLwaN8i9wBt_zxJCTr6A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYRG5GqGeZa8duuCvp8eLSlaA-w7gHc2oLmn9PCWInIoQ&oe=6B3CD589",
+      "thumbnail_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/968996001_18184979356521462_4809062693662468910_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=obMlwJwk8rMQ7kNvwHLPkcN&_nc_oc=AdrrKNF5QV0qjhT-LGuLdzjVm77XXgtlEw1O0xpCplJIVsWskMPF82jUfuomoiVj4fU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQJrrglaA5I6YpV0FQpuAkhclQ4_uF_20cRh4avQklEXuhXsW4RMau6UZyz9B4myHBI9pHmsNeZM_w&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZ4OXAhpPXrS6OKUtASC-fmtocJSCTDrZr1IfZWPtY6Ew&oe=6B3D4609",
       "post_url": "https://www.instagram.com/reel/DhkVhHmPp8m/",
       "likes": 0,
       "comments": 0
@@ -76,7 +88,7 @@
       "title": "경주 이 마을에서는 거짓말을 하면 넘어져요 😄",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/968996215_18184952503521462_1091980957601783035_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WHyhScmlYVQQ7kNvwFhuzSK&_nc_oc=AdrApscDXTkKeH8MwqBvtEe_QRarlao40FnU-SragfFoG2XD5vbMuSf5HyJxkWXGU9A&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_tpa=Q5bMBQInobaZ3eiAKJCc8ftEsE7MHMApQbWT-6muRAJCdINQcP0gxOFmivow9PVjKsFAZEAB7jW8BaMvSw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQaVnmmiuLLjOHGPvO0yDozKZe8BeoUQvf-6L0GQg2VLRw&oe=6B3CF16F",
+      "thumbnail_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/968996215_18184952503521462_1091980957601783035_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WHyhScmlYVQQ7kNvwFKiFFb&_nc_oc=AdqPXqjBum-W6a_eZziF3VUx9nQ99caOVgs9tBgBvNSyRQaaT0rZ29qiv8lxFT-Gp1c&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQI-33ghqCs_S7ZiqnPI5CV3fiHeO05RHjJRalNHK6ld4QVhLhy8n7cLiE41AIFqvc8TyFhnopewUQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbjxQZ0urrgK472RpNgXbK6qmItIbUgINMdnB6pM9TKtw&oe=6B3D61EF",
       "post_url": "https://www.instagram.com/reel/Dhj3oems_KB/",
       "likes": 0,
       "comments": 0
@@ -88,7 +100,7 @@
       "title": "경주 이 마을에서는 거짓말을 하면 넘어져요 😄",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/969803230_18184922668521462_7151828760737160534_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1ad6BJctTU0Q7kNvwHlky6B&_nc_oc=AdrUrtWcO9QCC09IiYtz7F3fX3a-MjnmdsXxAXfWixSW2Pq84zXKvCCtTklDjT5wLR0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_tpa=Q5bMBQK4byjMbH3FPuGxxaENgLGUljyN5fR7iulJaa1yT5_Gfvy7Qm-je1pWH8rLBOh3Em4_OH0T1FQPNg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZfI4Ln1PDSWYpToItZp8h58y8Vq-Tx8vKGRs3fjNxJig&oe=6B3CE994",
+      "thumbnail_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/969803230_18184922668521462_7151828760737160534_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=AFxVd57mz0kQ7kNvwEEAf_U&_nc_oc=AdrBVH0PLnC_SW2dYtD7SQz6LbOQN_RFRl1k3ZpPA4_8TT-XOUQHq9DmU6Aff2bJbZ0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQJHQpzYeRMesg6Sq8pmD3fJUD1_1OnGR8ha0tZVx4Zvbyb2cnIcKEHqiTVnZdYgqJcwQrE27KtYSQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZO1cZAVAMCysHpw8hc_GtmYHOK2uZDmF8DBOhTmOfcvw&oe=6B3D5A14",
       "post_url": "https://www.instagram.com/reel/DhjWOK4v67G/",
       "likes": 0,
       "comments": 0
@@ -100,7 +112,7 @@
       "title": "📍 경주 가전 1월 행사",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/958125840_18184817728521462_7508117709153709226_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rOe70hpfEtMQ7kNvwEfblLP&_nc_oc=Adqj-Ix_A8_tBKdfZmVCM94SHRXeF-ElgGBQetgGjTv3_Ec0KPud65e4O9RHqfwGHIA&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_tpa=Q5bMBQKLuHT7yTUPHW9SOv_twzV2qJBV1M2AoZ0xG9dbQZcUGVcz4xKv1ixDZAkxKNXAxs2oPdgxCcn82g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQa1qgkQSzrqOQrS38LHrjsFYGp323bDL7pmXSnjolqZlw&oe=6B3CE369",
+      "thumbnail_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958125840_18184817728521462_7508117709153709226_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rOe70hpfEtMQ7kNvwHksPwT&_nc_oc=AdrEXJZLJFjWrs8OUaIcXzi5NDqVLvDRry5CWO5rhZhUVmgMp-v8JdNJW3xJJcaKWD4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQKwOf_YxhYdwSe2RlASCUKNsI2hPvd25LerfJydfGLlfuTC3QN334tU7_TwSsyTtWtH--Yo0J7hyw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZFJjTaUlcSHPAs1x2s8lVki7Uaap-cjohtMtX-zi1E-A&oe=6B3D53E9",
       "post_url": "https://www.instagram.com/reel/Dhh-ReQzwd_/",
       "likes": 0,
       "comments": 0
@@ -112,20 +124,8 @@
       "title": "경주 혼수 가전, 모델부터 고르면 막히는 거 아세요?",
       "title_source": "caption",
       "summary": "",
-      "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958340414_18184571638521462_2409743537002057637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2sxr0sASk84Q7kNvwHGsprC&_nc_oc=AdrqBC695jJ_mbchvkLC57oFdyC1Fa_7BPNCyBtxEdRUnbLarvyZ1MVpbVS5331Ge9M&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_tpa=Q5bMBQJ0PzI3vAT0V8W6iVK_PN1tx-_EkEGqYeJKh4XtcsemJdrb9Ka1Qj3D0QoxjV6gpSaJxQyhm6uzTw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYJ5RapIf_5Saf2gzvqGcIc_RGgAZJP1utEsLu-TlZcRw&oe=6B3CED3E",
+      "thumbnail_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958340414_18184571638521462_2409743537002057637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2sxr0sASk84Q7kNvwFaK1G9&_nc_oc=AdoJS0_MJdr2BaozvUr8Jl-zI2TIPW7hb5pthnbXDdqjjql0VP31jsSBJkFRvLs0qmI&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=QgGMClkeS-pgqWOl8bKBGg&_nc_tpa=Q5bMBQKdrmor8TvTpPGA1k-niJQpgnK1AAr2SsUZBNxtYdi9W1x292BPXO7fAjk4x5JtREWk1PDtTmO0rA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZ4N3H4zVlqlpc0zrbl6p7BXf0i0MoYe5V2n0o5H_Q1qA&oe=6B3D5DBE",
       "post_url": "https://www.instagram.com/reel/DhefKYPpIuW/",
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "post_id": "18147138496612282",
-      "date": "2026-12-25 12:00:04",
-      "media_type": "image",
-      "title": "경주 혼수 냉장고, 몇 리터가 맞을까요?",
-      "title_source": "caption",
-      "summary": "",
-      "thumbnail_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/966511920_18183835087521462_8753926367412159719_n.png?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1QD9NY3abZUQ7kNvwGIuT5B&_nc_oc=AdpaHzqGigk9-4ev5LLzBVukiqBuYguDkxtwUgA0cn56rOKHwxhmXkHgfqI74Do6l7g&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=wpYHBzyg98hRW5FD8F4JPA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQagTddszfh0RDQKQ850ypJOmkKZQPAAOd61BnVLfARUgQ&oe=6B3D01F8",
-      "post_url": "https://www.instagram.com/p/DhVNuWOjDHx/",
       "likes": 0,
       "comments": 0
     }
